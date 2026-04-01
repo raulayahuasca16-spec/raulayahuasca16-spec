@@ -1,16 +1,26 @@
-## Hi there 👋
+🚀 Hola, soy Raúl Delgado | Full Stack Developer 
 
-<!--
-**raulayahuasca16-spec/raulayahuasca16-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack con un perfil proactivo y adaptabilidad ante retos tecnológicos. Mi enfoque combina el compromiso técnico con habilidades de comunicación y negociación.
 
-Here are some ideas to get you started:
+🛠️ Mi Stack TecnológicoFrontend: 
+⚛️ React, 
+💻 JavaScript (ES6+), 
+🟦 TypeScript, 
+🏷️ HTML5, 
+🎨 CSS3, 
+📦 Bootstrap.Backend: 
+🐍 Python, 
+🌐 Flask, 
+🟢 Node.js, 
+🎸 Django.
+Bases de Datos:
+🗄️ SQL (MySQL, PostgreSQL).
+Seguridad y Herramientas: 
+🔑 JWT (JSON Web Tokens), 
+🕒 Git / GitHub, 
+⚙️ UX/UI.Integraciones: 💳 Stripe, 🗺️ Mapbox, 🔑 Google OAuth 2.0.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Conecta conmigo
+📍 Ubicación: Granada, España.
+📧 Email: raulayahuasca16@gmail.com.
+🔗 LinkedIn: https://www.linkedin.com/in/raúl-delgado-33898b310/
